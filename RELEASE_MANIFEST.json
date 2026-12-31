@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "lm_motionnet_model.pth",
+      "run": "lm_motionnet",
+      "sha256": "fc410e7cf316776b97633729318eeb1903325287fcbe7e86b87319b1522005e6",
+      "mb": 5.8
+    }
+  ]
+}
