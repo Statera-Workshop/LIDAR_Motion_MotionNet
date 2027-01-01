@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| MotionNet | `perception.tracking_motion` | supervised | from_scratch, S budget | pass | 0.911 | 1 / 1 |
+| MotionNet | `perception.tracking_motion` | supervised | from_scratch, S budget | pass | 0.911 | 3 / 3 |
 
 ## Method
 
@@ -29,6 +29,10 @@ Value: skill = 1 - displacement error / error of 'nothing moves', on moving cell
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `lm_motionnet` | 0.911 | 0.000 | 0.300 | 1.750 -> 0.283 | pass |
+| 778 | `lm_motionnet_s778` | 0.916 | 0.000 | 0.300 | 1.740 -> 0.286 | pass |
+| 779 | `lm_motionnet_s779` | 0.915 | 0.000 | 0.300 | 1.783 -> 0.296 | pass |
+
+All 3 finished seeds: mean 0.914, range 0.911 - 0.916 (failed runs included).
 
 ![training loss](curve.png)
 
