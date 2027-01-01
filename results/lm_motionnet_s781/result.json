@@ -1,0 +1,30 @@
+{
+  "model": "lm_motionnet_s781",
+  "group": "LIDAR",
+  "stage": "S-train",
+  "metric": "motion_skill",
+  "value": 0.9130695264390243,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.3
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-02 01:13:02",
+  "extra": {
+    "params": 1448551,
+    "light_reimplementation": true,
+    "seed": 781,
+    "data": "KITTI Object",
+    "train_min": 8.2,
+    "simple_reference": 0.0,
+    "peak_vram_gb": 1.1,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.7325424270828564,
+  "last10_loss": 0.2826626719906926,
+  "steps": 6000,
+  "gpu_h": 0.137,
+  "end": "2027-01-02 01:21:17"
+}
